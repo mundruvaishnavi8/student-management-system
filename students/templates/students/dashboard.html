@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management Dashboard</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f4f9;
+            margin: 0;
+        }
+
+        .header {
+            background: #243b55;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ccc;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #555;
+        }
+
+        .count {
+            font-size: 45px;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .links {
+            margin-top: 30px;
+        }
+
+        .links a {
+            display: inline-block;
+            margin-right: 15px;
+            padding: 13px 22px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .links a:hover {
+            background: #0056b3;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Student Management System</h1>
+        <p>Dashboard - Manage Your Student Records</p>
+    </div>
+
+    <div class="container">
+
+        <h2>Dashboard Overview</h2>
+
+        <div class="card">
+            <h2>Total Students</h2>
+            <div class="count">{{ total_students }}</div>
+        </div>
+
+        <div class="links">
+            <a href="{% url 'student_register' %}">+ Add Student</a>
+
+            <a href="{% url 'student_list' %}">View Students</a>
+        </div>
+
+        <div class="footer">
+            <p>Student Management System | 2026</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
