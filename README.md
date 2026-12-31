@@ -1,6 +1,8 @@
 # Student Management System
 
+
 <img width="1311" height="793" alt="WhatsApp Image 2026-12-31 at 1 37 13 PM" src="https://github.com/user-attachments/assets/c520e604-4e11-4820-b341-e025431cd5e6" />
+
 
 <img width="1600" height="755" alt="WhatsApp Image 2026-12-31 at 1 36 52 PM" src="https://github.com/user-attachments/assets/673e63c4-fd37-4247-a379-8b63bd6db695" />
 
